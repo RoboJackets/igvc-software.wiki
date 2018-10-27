@@ -1,4 +1,5 @@
-# IGVC Software
+# IGVC Software [![Build Status](https://circleci.com/gh/RoboJackets/igvc-software/tree/master.svg?&style=shield)](https://circleci.com/gh/RoboJackets/igvc-software/tree/master)
+
 
 <p align="center">
 <img src="https://preview.ibb.co/j6Sa1V/sim.png" width="100%">
