@@ -15,4 +15,4 @@
 
 ## Styleguide
 
-* **[formatting guidelines](https://github.com/RoboJackets/igvc-software/wiki/formatting_guidelines)**
+* **[Formatting Guidelines](https://github.com/RoboJackets/igvc-software/wiki/Formatting-Guidelines)**
