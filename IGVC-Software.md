@@ -1,5 +1,3 @@
-# IGVC Software Documentation
-
 <p align="center">
 <img src="https://preview.ibb.co/j6Sa1V/sim.png" width="100%">
 </p>
