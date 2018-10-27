@@ -1,0 +1,50 @@
+## mapper
+
+Constructs an [Occupancy Grid](https://en.wikipedia.org/wiki/Occupancy_grid_mapping) of the robot's surrounding area using lidar and semantic segmentation cloud data. Publishes occupancy grid to `/map` topic for later use in path planning.
+
+Occupancy grid is published in the `/map` frame,  which is the world-fixed frame with the X axis pointing upwards. More information on the `/map` frame can be found in  [REP-105](http://www.ros.org/reps/rep-0105.html#map).
+
+**Launch Information:** mapper node currently launched from `mapper.launch` in `igvc_navigation`.
+
+### Subscribed Topics
+* `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
+    * Provides information regarding robot's position and orientation (Pose), as well as the robot's linear and angular velocity (Twist).
+* `/scan/pointcloud` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud.html)]
+    * 1D Pointcloud data containing one entry [x,y,z] for each point in the pointcloud. Original frame is `/lidar`.
+* `/semantic_segmentation_cloud` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud.html)]
+    * Pointcloud containing the location of lines obtained via pinhole projection of a camera located on the robot's main mast.
+* `/tf` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
+    * Transform tree topic. Provides transforms to child_frame_id from header.frame_id.
+* `/tf_static` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
+    * Contains transform information relating the robot's static frames (assumed to never change and be valid for all timestamps). Topic msg contains geometry_msgs/TransformStamped[] array where each element expresses a transform from coordinate frame header.frame_id to the coordinate frame child_frame_id.
+
+### Published Topics
+* `/map` [igvc_msgs/map]
+    * Topic containing the final occupancy grid as a [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) encoded within an igvc_msgs/map message.
+    * igvc_msgs/map message definition can be found in igvc_msgs package.
+
+**Debug Mode Only:**
+* `/map_debug` [[sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)]
+    * Holds sensor_msgs/Image msg pertaining to the occupancy grid.
+* `/map_debug_pcl` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)]
+    * Holds pointcloud representation of occupancy grid.
+
+
+### Parameters
+* `topics` (string, "/scan/pointcloud /semantic_segmentation_cloud")
+    * space-separated list of topics whose data will be incorporated into the occupancy grid.
+* `occupancy_grid_length` (int, 50)
+    * length of the occupancy grid in meters.
+* `occupancy_grid_width` (int, 50)
+* `occupancy_grid_resolution` (double, 0.2)
+* `start_X` (double, 25)
+* `start_Y` (double, 25)
+* `debug` (bool, true)
+* `orientation` (double, 1.57)
+    * robot's initial orientation.
+    * this parameter is quickly overriden by the orientation value obtained
+    from /odometry/filtered
+
+### Required tf Transforms
+`/lidar` → `/base_footprint`
+*
