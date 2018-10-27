@@ -36,14 +36,15 @@ Occupancy grid is published in the `/map` frame,  which is the world-fixed frame
 * `occupancy_grid_length` (int, 50)
     * length of the occupancy grid in meters.
 * `occupancy_grid_width` (int, 50)
+    * width of the occupancy grid in meters.
 * `occupancy_grid_resolution` (double, 0.2)
+    * resolution of occupancy grid. Lower values mean more points will be considered for the same length and width of the occupancy grid.
 * `start_X` (double, 25)
+    * robot's starting x position in the occupancy grid.
 * `start_Y` (double, 25)
-* `debug` (bool, true)
-* `orientation` (double, 1.57)
-    * robot's initial orientation.
-    * this parameter is quickly overriden by the orientation value obtained
-    from /odometry/filtered
+    * robot's starting y position in the occupancy grid.
+* `debug` (bool, true)    
+    * whether to run the node in debug more.
 
 ### Required tf Transforms
 * `/lidar` → `/base_footprint`
