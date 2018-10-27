@@ -1,0 +1,1 @@
+For consistency and ease of use, Documentation added to this repository should adhere to the [ROS StyleGuide](http://wiki.ros.org/StyleGuide)
