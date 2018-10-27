@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://preview.ibb.co/mNLbrV/mapping.png" width="100%">
+</p>
+
 You can get started with the IGVC code base right away by launching our simulator!
 
 **Load up Jessii:**
