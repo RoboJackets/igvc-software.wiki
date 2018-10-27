@@ -13,16 +13,16 @@ This wiki provides documentation for packages implemented in the igvc-software r
 ## Package Structure
 The igvc-software repository is comprised of multiple packages, each responsible of handling different tasks. The current package structure is broken down as follows:
 
-* igvc_description
-    * *Contains the URDF and models that are spawned into Gazebo.*
-* igvc_gazebo
-    * *Main simulation package in the igvc-software repository. Handles the robot's interaction with the ROS world, including sensor feedback and motor commands.*
-* igvc_msgs
-    * *Defines custom message used throughout IGVC-software packages.*
-* igvc_navigation
-    * *igvc_navigation provides the robot with the ability to map the environment, localize itself, and plan paths that will guide it to a GPS waypoint without hitting obstacles (i.e. barriers, lines) along the way.*
-* igvc_perception
-    * *Provides the robot with vision of its environment. This includes:*
+* **igvc_description**
+    * Contains the URDF and models that are spawned into Gazebo.
+* **igvc_gazebo**
+    * Main simulation package in the igvc-software repository. Handles the robot's interaction with the ROS world, including sensor feedback and motor commands.
+* **igvc_msgs**
+    * Defines custom message used throughout IGVC-software packages.
+* **igvc_navigation**
+    * igvc_navigation provides the robot with the ability to map the environment, localize itself, and plan paths that will guide it to a GPS waypoint without hitting obstacles (i.e. barriers, lines) along the way.
+* **igvc_perception**
+    * Provides the robot with vision of its environment. This includes:
         * lidar data in the form of a pointcloud.
         * A semantic segmentation pointcloud used to detect potholes and lines throughout the course.
 * igvc_platform 
