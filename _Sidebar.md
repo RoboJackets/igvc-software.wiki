@@ -12,3 +12,7 @@
 * [igvc_platform](https://github.com/RoboJackets/igvc-software/wiki/igvc_platform)
 * [igvc_rviz_plugins](https://github.com/RoboJackets/igvc-software/wiki/igvc_rviz_plugins)
 * [igvc_utils](https://github.com/RoboJackets/igvc-software/wiki/igvc_utils)
+
+## Styleguide
+
+* **[formatting guidelines](https://github.com/RoboJackets/igvc-software/wiki/formatting_guidelines)**
