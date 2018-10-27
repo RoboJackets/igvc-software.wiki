@@ -46,5 +46,6 @@ Occupancy grid is published in the `/map` frame,  which is the world-fixed frame
     from /odometry/filtered
 
 ### Required tf Transforms
-`/lidar` → `/base_footprint`
-*
+* `/lidar` → `/base_footprint`
+    * Transforms lidar readings from the `/lidar` coordinate frame to the `/base_footprint`; the representation of the robot's position on the floor. More information regarding base_footprint found in [REP-120](http://www.ros.org/reps/rep-0120.html#base-footprint).
+
