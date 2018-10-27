@@ -1,5 +1,3 @@
-## Running the Simulation
-
 You can get started with the IGVC code base right away by launching our simulator!
 
 **Load up Jessii:**
