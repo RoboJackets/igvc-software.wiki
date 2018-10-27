@@ -1,5 +1,3 @@
-## mapper
-
 Constructs an [Occupancy Grid](https://en.wikipedia.org/wiki/Occupancy_grid_mapping) of the robot's surrounding area using lidar and semantic segmentation cloud data. Publishes occupancy grid to `/map` topic for later use in path planning.
 
 Occupancy grid is published in the `/map` frame,  which is the world-fixed frame with the X axis pointing upwards. More information on the `/map` frame can be found in  [REP-105](http://www.ros.org/reps/rep-0105.html#map).
