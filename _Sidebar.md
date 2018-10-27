@@ -8,6 +8,8 @@
 * [igvc_gazebo](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
 * [igvc_msgs](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
 * **[igvc_navigation](https://github.com/RoboJackets/igvc-software/wiki/igvc_navigation)**
+    * <strong>nodes</strong>
+        * [`mapper`](https://github.com/RoboJackets/igvc-software/wiki/mapper)
 * [igvc_perception](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
 * [igvc_platform](https://github.com/RoboJackets/igvc-software/wiki/igvc_platform)
 * [igvc_rviz_plugins](https://github.com/RoboJackets/igvc-software/wiki/igvc_rviz_plugins)
