@@ -32,10 +32,3 @@ Current packages in the repository are:
 7. igvc_rviz_plugins
 8. igvc_utils
 
-
----
-
-## Documentation Formatting
-
-For consistency and ease of use, Documentation added to this repository should adhere to the [ROS StyleGuide](http://wiki.ros.org/StyleGuide)
-
