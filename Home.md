@@ -1,8 +1,7 @@
 # IGVC Software Documentation
 
-
 <p align="center">
-<img src="https://image.ibb.co/iByLO0/icj-UQ1540173716.jpg" width="80%">
+<img src="https://ibb.co/doMPvq"><img src="https://preview.ibb.co/j6Sa1V/sim.png" width="100%">
 </p>
 
 ---
