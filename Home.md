@@ -2,7 +2,7 @@
 
 
 <p align="center">
-<img src="https://image.ibb.co/iByLO0/icj-UQ1540173716.jpg" width="50%">
+<img src="https://image.ibb.co/iByLO0/icj-UQ1540173716.jpg" width="80%">
 </p>
 
 ---
