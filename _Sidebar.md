@@ -4,3 +4,11 @@
 
 ## Documentation
 ### Packages
+* [igvc_description](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
+* [igvc_gazebo](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
+* [igvc_msgs](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
+* [igvc_navigation](https://github.com/RoboJackets/igvc-software/wiki/igvc_navigation)
+* [igvc_perception](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
+* [igvc_platform](https://github.com/RoboJackets/igvc-software/wiki/igvc_platform)
+* [igvc_rviz_plugins](https://github.com/RoboJackets/igvc-software/wiki/igvc_rviz_plugins)
+* [igvc_utils](https://github.com/RoboJackets/igvc-software/wiki/igvc_utils)
