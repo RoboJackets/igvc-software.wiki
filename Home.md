@@ -20,29 +20,13 @@ The igvc-software repository is comprised of multiple packages, each responsible
 * igvc_msgs
     * *Defines custom message used throughout IGVC-software packages.*
 * igvc_navigation
+    * *igvc_navigation provides the robot with the ability to map the environment, localize itself, and plan paths that will guide it to a GPS waypoint without hitting obstacles (i.e. barriers, lines) along the way.*
+* igvc_perception
+    * *Provides the robot with vision of its environment. This includes:*
+        * lidar data in the form of a pointcloud.
+        * A semantic segmentation pointcloud used to detect potholes and lines throughout the course.
+* igvc_platform 
+* igvc_rviz_plugins
+* igvc_utils
 
-5. igvc_perception
-    *
-6. igvc_platform
-7. igvc_rviz_plugins
-8. igvc_utils
-
-## Package Documentation
-
-The files found in this directory document the functionality and implementation of all nodes in the [IGVC-software](https://github.com/RoboJackets/igvc-software) repository.
-
-Current packages in the repository are:
-
-1. igvc_description
-    * *This package contains the URDF and the models that are spawned into Gazebo.*
-2. igvc_gazebo
-    *
-3. igvc_msgs
-    * *Defines custom message used throughout IGVC-software packages.*
-4. igvc_navigation
-5. igvc_perception
-    *
-6. igvc_platform
-7. igvc_rviz_plugins
-8. igvc_utils
 
