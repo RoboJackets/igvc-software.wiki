@@ -5,14 +5,6 @@
 </p>
 
 ---
-
-## Table of Contents
-* [Package documentation](#package-documentation)
-* [Formatting Guidelines](#documentation-formatting)
-* [Running the simulation](https://github.com/RoboJackets/igvc-software/wiki/Simulation)
-* [Running IRL](#running-jessii-in-real-life)
-
----
 ## Package Documentation
 
 The files found in this directory document the functionality and implementation of all nodes in the [IGVC-software](https://github.com/RoboJackets/igvc-software) repository.
