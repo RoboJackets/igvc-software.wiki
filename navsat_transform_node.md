@@ -9,7 +9,7 @@ Further explanation of the node can be obtained through [their documentation](ht
 This entry will serve to document the parameters used by the igvc-software repository in our implementation of the `ekf_localization_node`.
 
 ### Subscribed Topics
-* `/imu` [[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)]
+* `/imu` fix[[sensor_msgs/NavSatFix](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/NavSatFix.html)]
     * Provides information regarding the robot's linear acceleration, orientation, and angular velocity.
 * `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
     * Contains a filtered estimate of the robots odometry. This includes estimates of the robot's position, orientation, linear velocity, and angular velocity.
