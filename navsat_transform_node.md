@@ -6,9 +6,7 @@ In the case of igvc-software, the 'world frame' is `/odom`.
 
 Further explanation of the node can be obtained through [their documentation](http://docs.ros.org/melodic/api/robot_localization/html/navsat_transform_node.html#navsat-transform-node).
 
-**Launch Information:** `ekf_localization_node` currently launched from `localization.launch`.
-
-This entry will serve to document the parameters used by the igvc-software repository in our implementation of the `ekf_localization_node`.
+This entry will serve to document the parameters used by the igvc-software repository in our implementation of the `navsat_transform_node`.
 
 ### Subscribed Topics
 * `/fix` [[sensor_msgs/NavSatFix](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/NavSatFix.html)]
