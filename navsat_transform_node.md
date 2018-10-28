@@ -19,12 +19,11 @@ This entry will serve to document the parameters used by the igvc-software repos
     * Contains transform information relating the robot's static frames (assumed to never change and be valid for all timestamps). Topic msg contains geometry_msgs/TransformStamped[] array where each element expresses a transform from coordinate frame header.frame_id to the coordinate frame child_frame_id.
 
 ### Published Topics
-* `/accel/filtered` [[geometry_msgs/AccelWithCovarianceStamped](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/AccelWithCovariance.html)]
-    * Contains filtered values for the robot's linear and angular acceleration.
-* `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
-    * Contains a filtered estimate of the robots odometry. This includes estimates of the robot's position, orientation, linear velocity, and angular velocity.
-* `/diagnostics` [[diagnostic_msgs/DiagnosticArray](http://docs.ros.org/melodic/api/diagnostic_msgs/html/msg/DiagnosticArray.html)]
-    * Provides diagnostics for debugging.
+* `/gps/filtered` [[sensor_msgs/NavSatFix](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/NavSatFix.html)]
+    * sensor_msgs/NavSatFix message containing robot's world frame position as GPS coordinates.
+
+* `/odometry/gps` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
+    *  Odometry message of robot's coordinates that are consistent with world frame.
 
 
 ### Parameters
