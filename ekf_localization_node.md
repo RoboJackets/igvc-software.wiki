@@ -12,7 +12,7 @@ This entry will serve to document the parameters used by the igvc-software repos
 * `/imu` [[sensor_msgs/Imu](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Imu.html)]
     * Provides information regarding the robot's linear acceleration, orientation, and angular velocity.
 * `/odometry/gps` [[nav_msgs/odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
-    * Contains coordinates in the robot's world frame. Publishing of `/odometry/gps` handles by `navsat_transform_node`.
+    * Contains coordinates in the robot's world frame. Publishing of `/odometry/gps` handled by `navsat_transform_node`.
 * `/tf` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
     * Transform tree topic. Provides transforms to child_frame_id from header.frame_id.
 * `/tf_static` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
