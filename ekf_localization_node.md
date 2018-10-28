@@ -28,21 +28,23 @@ This entry will serve to document the parameters used by the igvc-software repos
 
 
 ### Parameters
-* `topics` (string, "/scan/pointcloud /semantic_segmentation_cloud")
-    * space-separated list of topics whose data will be incorporated into the occupancy grid.
-* `occupancy_grid_length` (int, 50)
-    * length of the occupancy grid in meters.
-* `occupancy_grid_width` (int, 50)
-    * width of the occupancy grid in meters.
-* `occupancy_grid_resolution` (double, 0.2)
-    * resolution of occupancy grid. Lower values mean more points will be considered for the same length and width of the occupancy grid.
-* `start_X` (double, 25)
-    * robot's starting x position in the occupancy grid.
-* `start_Y` (double, 25)
-    * robot's starting y position in the occupancy grid.
-* `debug` (bool, true)    
-    * whether to run the node in debug more.
 
-### Required tf Transforms
-* `/lidar` → `/base_footprint`
-    * Transforms lidar readings from the `/lidar` coordinate frame to the `/base_footprint`; the representation of the robot's position on the floor. More information regarding base_footprint found in [REP-120](http://www.ros.org/reps/rep-0120.html#base-footprint).
+* `base_link_frame` (string, "base_footprint")
+    * robot's body-fixed reference frame.
+* `freqeuency` (float, 30)
+    * desired hz for node.
+* `two_d_mode` (boolean, true)
+    * For when robot is operating in a planar environment and comfortable with ignoring the subtle variations in the ground (as reported by an IMU).
+
+**Wheel Odomety Parameters**
+* `odom0` (string, /wheel_odometry/)
+    * Source of fused odometry data.
+* `odom0_differential` (boolean, false)
+    * Whether to integrate pose variables differentially. That is, whether consecutive pose variables should be subtracted from their preceding value and converted to a velocity.
+    * set to `false` as we are fusing gps data from `navsat_transform_node`.
+* `odom0_config` ([bool], `[false,  false, false,
+                               false, false, false,
+                               false, false, false,
+                               false, false, false,
+                               false, false, false]`)
+    * what variables of messages should be fused into the final state estimate. Order of fused messages defined in the [`robot_localization` docs](http://docs.ros.org/melodic/api/robot_localization/html/state_estimation_nodes.html#sensor).
