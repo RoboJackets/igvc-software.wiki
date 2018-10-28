@@ -2,6 +2,8 @@ From `robot_localization`'s documentation for the `navsat_transform_node`:
 
 > `navsat_transform_node` takes as input a nav_msgs/Odometry message (usually the output of `ekf_localization_node` or `ukf_localization_node`), a sensor_msgs/Imu containing an accurate estimate of your robot’s heading, and a sensor_msgs/NavSatFix message containing GPS data. It produces an odometry message in coordinates that are consistent with your robot’s world frame. This value can be directly fused into your state estimate.
 
+In the case of igvc-software, the 'world frame' is `/odom`.
+
 Further explanation of the node can be obtained through [their documentation](http://docs.ros.org/melodic/api/robot_localization/html/navsat_transform_node.html#navsat-transform-node).
 
 **Launch Information:** `ekf_localization_node` currently launched from `localization.launch`.
@@ -9,8 +11,8 @@ Further explanation of the node can be obtained through [their documentation](ht
 This entry will serve to document the parameters used by the igvc-software repository in our implementation of the `ekf_localization_node`.
 
 ### Subscribed Topics
-* `/imu` fix[[sensor_msgs/NavSatFix](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/NavSatFix.html)]
-    * Provides information regarding the robot's linear acceleration, orientation, and angular velocity.
+* `/fix` [[sensor_msgs/NavSatFix](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/NavSatFix.html)]
+    * Provides a GPS estimate of the robot's latitude, longitude, and altitude.
 * `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
     * Contains a filtered estimate of the robots odometry. This includes estimates of the robot's position, orientation, linear velocity, and angular velocity.
 * `/tf` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
