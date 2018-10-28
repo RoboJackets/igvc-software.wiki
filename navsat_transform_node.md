@@ -42,44 +42,6 @@ This entry will serve to document the parameters used by the igvc-software repos
     *  Publish broadcast between the UTM grid and the frame of the input odometry data (`\odom`). 
 * `publish_filtered_gps` (boolean, true)
     * Publish latitude and longitude of the robot position.
+* `use_odometry_yaw` (boolean, false)
+    * Use yaw angle from the input odom source.
 
-**Wheel Odomety Parameters**
-* `odom0` (string, /wheel_odometry/)
-    * Source of odometry data.
-* `odom0_differential` (boolean, false)
-    * Whether to integrate pose variables differentially. That is, whether consecutive pose variables should be subtracted from their preceding value and converted to a velocity.
-    * set to `false` as we are fusing gps data from `navsat_transform_node`.
-* `odom0_config` ([bool], `[false,  false, false,
-                               false, false, false,
-                               false, false, false,
-                               false, false, false,
-                               false, false, false]`)
-    * what variables of messages should be fused into the final state estimate. Order of fused messages defined in the [`robot_localization` docs](http://docs.ros.org/melodic/api/robot_localization/html/state_estimation_nodes.html#sensor).
-
-**IMU Parameters**
-* `imu0` (string, /imu/)
-    * Source of imu data.
-* `imu0_differential` (boolean, false)
-    * Whether to integrate pose variables differentially. That is, whether consecutive pose variables should be subtracted from their preceding value and converted to a velocity.
-    * set to `false` as we are fusing gps data from `navsat_transform_node`.
-* `imu0_remove_gravitational_acceleration` (boolean, false)
-    * this parameter determines whether or not acceleration due to gravity is removed from the acceleration measurement before fusing it.
-* `imu0_config` ([bool], `[false, false, false,
-                                 false, false, true,
-                                 false, false, false,
-                                 false,  false,  true,
-                                 false,  false,  true]`)
-    * what variables of messages should be fused into the final state estimate. Order of fused messages defined in the [`robot_localization` docs](http://docs.ros.org/melodic/api/robot_localization/html/state_estimation_nodes.html#sensor).
-
-
-**GPS Parameters**
-* `odom1` (string, "/odometry/gps")
-    * source of gps data.
-* `odom1_config` ([bool], `[true, true, false,
-                               false, false, false,
-                               false, false, false,
-                               false, false, false,
-                               false, false, false]`)
-    * what variables of messages should be fused into the final state estimate. Order of fused messages defined in the [`robot_localization` docs](http://docs.ros.org/melodic/api/robot_localization/html/state_estimation_nodes.html#sensor).
-* `odom1_differential` (boolean, false)
-    * Whether to integrate pose variables differentially. That is, whether consecutive pose variables should be subtracted from their preceding value and converted to a velocity.
