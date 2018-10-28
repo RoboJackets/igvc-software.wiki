@@ -20,19 +20,11 @@ This entry will serve to document the parameters used by the igvc-software repos
 
 ### Published Topics
 * `/accel/filtered` [[geometry_msgs/AccelWithCovarianceStamped](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/AccelWithCovariance.html)]
-    * Topic containing the final occupancy grid as a [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) encoded within an igvc_msgs/map message.
-    * igvc_msgs/map message definition can be found in igvc_msgs package.
-* `/diagnostics`
-
-* `/odometry/filtered`
-
-* `/tf`
-
-**Debug Mode Only:**
-* `/map_debug` [[sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)]
-    * Holds sensor_msgs/Image msg pertaining to the occupancy grid.
-* `/map_debug_pcl` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)]
-    * Holds pointcloud representation of occupancy grid.
+    * Contains filtered values for the robot's linear and angular acceleration.
+* `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
+    * Contains a filtered estimate of the robots odometry. This includes estimates of the robot's position, orientation, linear velocity, and angular velocity.
+* `/diagnostics` [[diagnostic_msgs/DiagnosticArray](http://docs.ros.org/melodic/api/diagnostic_msgs/html/msg/DiagnosticArray.html)]
+    * Provides diagnostics for debugging.
 
 
 ### Parameters
