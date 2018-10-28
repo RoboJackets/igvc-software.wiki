@@ -17,6 +17,8 @@ This entry will serve to document the parameters used by the igvc-software repos
     * Transform tree topic. Provides transforms to child_frame_id from header.frame_id.
 * `/tf_static` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
     * Contains transform information relating the robot's static frames (assumed to never change and be valid for all timestamps). Topic msg contains geometry_msgs/TransformStamped[] array where each element expresses a transform from coordinate frame header.frame_id to the coordinate frame child_frame_id.
+* `/wheel_odometry` [[nav_msgs/odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
+    * Contains odometry information as reported by the wheel's encoders.
 
 ### Published Topics
 * `/accel/filtered` [[geometry_msgs/AccelWithCovarianceStamped](http://docs.ros.org/melodic/api/geometry_msgs/html/msg/AccelWithCovariance.html)]
