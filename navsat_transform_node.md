@@ -34,8 +34,14 @@ This entry will serve to document the parameters used by the igvc-software repos
     * The time, in seconds, to wait before calculating the transform from GPS coordinates to your robot’s world frame.
 * `magnetic_declination_radians` (float, 0)
     * Difference between the magnetic north (what the IMU reads) and the true north. For more information, see [here](http://www.magnetic-declination.com/what-is-magnetic-declination.php).
-* `publish_acceleration` (boolean, true)
-    * Whether or not to publish acceleration information.
+* `two_d_mode` (boolean, true)
+    * Assumes we're in a planar environment.
+* `zero_altitude` (boolean, true)
+    * Sets altitude to 0.
+* `broadcast_utm_transform` (boolean, true)
+    *  Publish broadcast between the UTM grid and the frame of the input odometry data (`\odom`). 
+* `publish_filtered_gps` (boolean, true)
+    * Publish latitude and longitude of the robot position.
 
 **Wheel Odomety Parameters**
 * `odom0` (string, /wheel_odometry/)
