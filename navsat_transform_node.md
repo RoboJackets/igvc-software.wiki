@@ -2,7 +2,7 @@ From `robot_localization`'s documentation for the `navsat_transform_node`:
 
 > `navsat_transform_node` takes as input a nav_msgs/Odometry message (usually the output of `ekf_localization_node` or `ukf_localization_node`), a sensor_msgs/Imu containing an accurate estimate of your robot’s heading, and a sensor_msgs/NavSatFix message containing GPS data. It produces an odometry message in coordinates that are consistent with your robot’s world frame. This value can be directly fused into your state estimate.
 
-In the case of igvc-software, the 'world frame' is `/odom`.
+In the case of igvc-software, the 'world frame' is `/odom`. 
 
 Further explanation of the node can be obtained through [their documentation](http://docs.ros.org/melodic/api/robot_localization/html/navsat_transform_node.html#navsat-transform-node).
 
@@ -28,12 +28,12 @@ This entry will serve to document the parameters used by the igvc-software repos
 
 ### Parameters
 
-* `base_link_frame` (string, "base_footprint")
-    * robot's body-fixed reference frame.
 * `freqeuency` (float, 30)
     * desired hz for node.
-* `two_d_mode` (boolean, true)
-    * For when robot is operating in a planar environment and comfortable with ignoring the subtle variations in the ground (as reported by an IMU).
+* `delay` (float, 0)
+    * The time, in seconds, to wait before calculating the transform from GPS coordinates to your robot’s world frame.
+* `magnetic_declination_radians` (float, 0)
+    * Difference between the magnetic north (what the IMU reads) and the true north. For more information, see [here](http://www.magnetic-declination.com/what-is-magnetic-declination.php).
 * `publish_acceleration` (boolean, true)
     * Whether or not to publish acceleration information.
 
