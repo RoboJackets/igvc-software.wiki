@@ -12,6 +12,7 @@
         * [`mapper`](https://github.com/RoboJackets/igvc-software/wiki/mapper)
         * [`ekf_localization_node`](https://github.com/RoboJackets/igvc-software/wiki/ekf_localization_node)
         * [`navsat_transform_node`](https://github.com/RoboJackets/igvc-software/wiki/navsat_transform_node)
+        * [`waypoint_source`](https://github.com/RoboJackets/igvc-software/wiki/waypoint_source)
 * [igvc_perception](https://github.com/RoboJackets/igvc-software/wiki/igvc_description)
 * [igvc_platform](https://github.com/RoboJackets/igvc-software/wiki/igvc_platform)
 * [igvc_rviz_plugins](https://github.com/RoboJackets/igvc-software/wiki/igvc_rviz_plugins)
