@@ -17,9 +17,8 @@ computed path is published in the world-fixed `/odom` frame. More information on
     * PointStamped message containing the [x,y] coordinates of the waypoint in `/odom`.
 
 ### Published Topics
-* `/map` [igvc_msgs/map]
-    * Topic containing the final occupancy grid as a [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) encoded within an igvc_msgs/map message.
-    * igvc_msgs/map message definition can be found in igvc_msgs package.
+* `/path` [[nav_msgs/Path](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Path.html)]
+    * Computed paths are published to this topic. Each `nav_msgs/Path` message contains an ordered sequence of [poses](http://docs.ros.org/lunar/api/geometry_msgs/html/msg/PoseStamped.html) in `/odom` representing the path from the robot's current location to the goal.
 
 ### Parameters
 * `goal_range` (double)
