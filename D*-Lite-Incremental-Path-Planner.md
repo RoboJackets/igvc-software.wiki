@@ -10,9 +10,10 @@ computed path is published in the world-fixed `/odom` frame. More information on
 **Launch Information:** d_lite_planner node currently launched from `d_lite_planner.launch` in `igvc_navigation`.
 
 ### Subscribed Topics
-* `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
-    * Provides information regarding robot's position and orientation (Pose), as well as the robot's linear and angular velocity (Twist).
-* `/scan/pointcloud` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud.html)]
+* `/map` [igvc_msgs/map]
+    * Topic containing the final occupancy grid as a [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) encoded within an igvc_msgs/map message.
+    * igvc_msgs/map message definition can be found in igvc_msgs package.
+* `/waypoint` [[geometry_msgs/PointStamped](http://docs.ros.org/lunar/api/geometry_msgs/html/msg/PointStamped.html)]
     * 1D Pointcloud data containing one entry [x,y,z] for each point in the pointcloud. Original frame is `/lidar`.
 * `/semantic_segmentation_cloud` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud.html)]
     * Pointcloud containing the location of lines obtained via pinhole projection of a camera located on the robot's main mast.
@@ -26,30 +27,18 @@ computed path is published in the world-fixed `/odom` frame. More information on
     * Topic containing the final occupancy grid as a [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) encoded within an igvc_msgs/map message.
     * igvc_msgs/map message definition can be found in igvc_msgs package.
 
-**Debug Mode Only:**
-* `/map_debug` [[sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)]
-    * Holds sensor_msgs/Image msg pertaining to the occupancy grid.
-* `/map_debug_pcl` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)]
-    * Holds pointcloud representation of occupancy grid.
-
-
 ### Parameters
-* `topics` (string, "/scan/pointcloud /semantic_segmentation_cloud")
-    * space-separated list of topics whose data will be incorporated into the occupancy grid.
-* `occupancy_grid_length` (int, 50)
-    * length of the occupancy grid in meters.
-* `occupancy_grid_width` (int, 50)
-    * width of the occupancy grid in meters.
-* `occupancy_grid_resolution` (double, 0.2)
-    * resolution of occupancy grid. Lower values mean more points will be considered for the same length and width of the occupancy grid.
-* `start_X` (double, 25)
-    * robot's starting x position in the occupancy grid.
-* `start_Y` (double, 25)
-    * robot's starting y position in the occupancy grid.
-* `debug` (bool, true)    
-    * whether to run the node in debug more.
-
-### Required tf Transforms
-* `/lidar` → `/base_footprint`
-    * Transforms lidar readings from the `/lidar` coordinate frame to the `/base_footprint`; the representation of the robot's position on the floor. More information regarding base_footprint found in [REP-120](http://www.ros.org/reps/rep-0120.html#base-footprint).
+* `goal_range` (double)
+    * Distance at which a node is considered a valid goal.
+* `c_space` (double)
+    * Robot configuration space.
+* `rate` (double)
+    * Path calculation rate.
+* `maximum_distance` (double)
+    * Maximum euclidean distance to the goal node for which a path will be calculated.
+* `publish_expanded` (bool)
+    * Whether or not to Publish a [pointcloud](http://docs.ros.org/hydro/api/pcl/html/classpcl_1_1PointCloud.html) of search nodes on the /expanded topic.
+* `follow_old_path` (bool)    
+    * If, for some reason, the path planner decides no optimal path
+        currently exists, use the previously generated path instead.
 
