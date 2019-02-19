@@ -7,7 +7,7 @@ Computes the optimal path from the current robot position to the goal node using
 
 computed path is published in the world-fixed `/odom` frame. More information on the `/odom` frame can be found in  [REP-105](http://www.ros.org/reps/rep-0105.html#odom).
 
-**Launch Information:** mapper node currently launched from `mapper.launch` in `igvc_navigation`.
+**Launch Information:** d_lite_planner node currently launched from `d_lite_planner.launch` in `igvc_navigation`.
 
 ### Subscribed Topics
 * `/odometry/filtered` [[nav_msgs/Odometry](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Odometry.html)]
