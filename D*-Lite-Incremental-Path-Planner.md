@@ -14,13 +14,7 @@ computed path is published in the world-fixed `/odom` frame. More information on
     * Topic containing the final occupancy grid as a [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) encoded within an igvc_msgs/map message.
     * igvc_msgs/map message definition can be found in igvc_msgs package.
 * `/waypoint` [[geometry_msgs/PointStamped](http://docs.ros.org/lunar/api/geometry_msgs/html/msg/PointStamped.html)]
-    * 1D Pointcloud data containing one entry [x,y,z] for each point in the pointcloud. Original frame is `/lidar`.
-* `/semantic_segmentation_cloud` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud.html)]
-    * Pointcloud containing the location of lines obtained via pinhole projection of a camera located on the robot's main mast.
-* `/tf` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
-    * Transform tree topic. Provides transforms to child_frame_id from header.frame_id.
-* `/tf_static` [[tf2_msgs/TFMessage](http://docs.ros.org/jade/api/tf2_msgs/html/msg/TFMessage.html)]
-    * Contains transform information relating the robot's static frames (assumed to never change and be valid for all timestamps). Topic msg contains geometry_msgs/TransformStamped[] array where each element expresses a transform from coordinate frame header.frame_id to the coordinate frame child_frame_id.
+    * PointStamped message containing the [x,y] coordinates of the waypoint in `/odom`.
 
 ### Published Topics
 * `/map` [igvc_msgs/map]
