@@ -19,6 +19,8 @@ computed path is published in the world-fixed `/odom` frame. More information on
 ### Published Topics
 * `/path` [[nav_msgs/Path](http://docs.ros.org/melodic/api/nav_msgs/html/msg/Path.html)]
     * Computed paths are published to this topic. Each `nav_msgs/Path` message contains an ordered sequence of [poses](http://docs.ros.org/lunar/api/geometry_msgs/html/msg/PoseStamped.html) in `/odom` representing the path from the robot's current location to the goal.
+* `/expanded` [[sensor_msgs/PointCloud2](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/PointCloud2.html)]
+    * A 3D pointcloud containing the graph search's expanded nodes is published to this topic each time a path is computed.
 
 ### Parameters
 * `goal_range` (double)
