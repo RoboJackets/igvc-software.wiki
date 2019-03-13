@@ -41,7 +41,35 @@ rosdep update
 
 ## Step 7. Environment setup
 It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:
-```
+```bash
 echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
+```
+
+## Step 8. Initialize Catkin workspace
+```bash
+cd <path to where you want to keep the project>
+mkdir catkin_ws; cd catkin_ws
+mkdir src; cd src
+catkin_init_workspace
+cd ..
+catkin_make
+```
+
+## Step 9. Clone IGVC Repository
+```bash
+cd src
+git clone https://github.com/RoboJackets/igvc-software.git
+```
+
+## Step 10. Install ROS Dependencies
+```bash
+cd ..
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+rosdep install --from-path src --ignore-src -y
+```
+
+## Step 11. Build the Code
+```
+catkin_make
 ```
