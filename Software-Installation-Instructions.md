@@ -1,6 +1,6 @@
 Welcome! Let's jump right in.
 
-Robojackets IGVC currently supports the Ubuntu 18.04 and ROS-melodic environment. If you don't know what those are, don't worry! The project may build/run in other environments, but we can't guarantee it. Most of these instructions were gathered directly from [ROS's installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu).
+Robojackets IGVC currently supports the **Ubuntu 18.04** and **ROS-melodic** environment. If you don't know what those are, don't worry! The project may build/run in other environments, but we can't guarantee it. Most of these instructions were gathered directly from [ROS's installation guide](http://wiki.ros.org/melodic/Installation/Ubuntu).
 
 Ok, lets get down to business.
 
