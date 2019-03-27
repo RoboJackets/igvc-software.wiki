@@ -20,3 +20,7 @@ The calibration process for both IMU's is exactly the same. As such, I will cove
 6. **Sphere Calibration:** To calibrate for the Earth's magnetic field, we make use of Yost Lab's Sphere Calibration Wizard. To run this, click **Sensor**, click **Calibration**, and select **Run Sphere Calibration Wizard**. Now, spin the IMU around all axes until you have densely covered the whole sphere with magnetometer measurements. The more samples the better, I find that >400 samples densely covering the sphere provides good results. 
 7. **Gradient Descent Calibration:** To calibrate the IMU's accelerometer and compass, we run the Gradient Descent Calibration Wizard. click **Sensor**, click **Calibration**, and select **Run Gradient Descent Calibration Wizard**. Now, follow the on-screen instructions, making sure that the IMU is properly oriented for each step. 
 8. Finally, in the main app window, click **Commit Settings** in the **Commands** section in the bottom right
+
+That's it, after running both calibration wizards you should find that the IMU provides accurate orientation readings. If you want to confirm that the accelerometer's acceleration readings and the gyroscope's angular readings make sense, click **Data Charts** in the **Commands** section and double-check that the readings make sense. 
+
+To calibrate the second IMU, run the same commands as above.
