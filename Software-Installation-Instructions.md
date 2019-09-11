@@ -5,7 +5,8 @@ Robojackets IGVC currently supports the **Ubuntu 18.04** and **ROS-melodic** env
 Ok, lets get down to business.
 
 ## Step 1. Get Terminator
-Forget the default Ubuntu terminal, we need both horizontal and vertical splits for productive activity. Start up the default terminal and type:
+**Optional, but highly encouraged**
+Forget the default Ubuntu terminal, we need both horizontal and vertical splits for productivity. Start up the default terminal and type:
 ```bash
 sudo apt install terminator
 ```
