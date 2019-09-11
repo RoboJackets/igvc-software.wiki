@@ -60,7 +60,7 @@ catkin_make
 ## Step 9. Clone IGVC Repository
 ```bash
 cd src
-git clone https://github.com/RoboJackets/igvc-software.git
+git clone --recursive https://github.com/RoboJackets/igvc-software.git
 ```
 
 ## Step 10. Install ROS Dependencies
