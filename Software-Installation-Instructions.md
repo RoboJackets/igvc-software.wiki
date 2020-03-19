@@ -70,7 +70,19 @@ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 rosdep install --from-path src --ignore-src -y
 ```
 
-## Step 11. Build the Code
+## Step 11. Install kindr library
+```bash
+git clone https://github.com/ANYbotics/kindr.git
+cd kindr
+mkdir build
+cd build
+cmake ..
+sudo make install
+cd ../..
+rm -rf kindr
+```
+
+## Step 12. Build the Code
 ```
 catkin_make
 ```
