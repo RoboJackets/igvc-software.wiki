@@ -63,26 +63,16 @@ cd src
 git clone --recursive https://github.com/RoboJackets/igvc-software.git
 ```
 
-## Step 10. Install ROS Dependencies
+## Step 10. Install Dependencies
 ```bash
 cd ..
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
-rosdep install --from-path src --ignore-src -y
+cd src/igvc-software
+./install_dependencies.sh
 ```
 
-## Step 11. Install kindr library
-```bash
-git clone https://github.com/ANYbotics/kindr.git
-cd kindr
-mkdir build
-cd build
-cmake ..
-sudo make install
+## Step 11. Build the Code
+```
 cd ../..
-rm -rf kindr
-```
-
-## Step 12. Build the Code
-```
 catkin_make
 ```
