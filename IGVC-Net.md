@@ -8,7 +8,7 @@ IGVC Net is the convolutional neural network (CNN) used for the IGVC competition
 
 # Training/Evaluation
 ## Dataset setup
-1) Download the example data (https://cloud.robojackets.org/apps/files/?dir=/IGVC/Software/vision_dataset/old&fileid=140512)
+1) Download the example data
 2) 
 
 TODO
